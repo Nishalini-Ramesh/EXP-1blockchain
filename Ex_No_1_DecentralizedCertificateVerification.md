@@ -39,10 +39,12 @@ High-Level Overview:
 ● Enables quick verification by employers or other institutions.
 ● Shows how blockchain can be used in education and credential verification.
 ```
-<img width="1916" height="1085" alt="Screenshot 2026-11-18 091357" src="https://github.com/user-attachments/assets/16b28477-30d2-4f21-a0f8-9532cb8b664b" />
+<img width="1917" height="1198" alt="Screenshot 2026-11-03 173743" src="https://github.com/user-attachments/assets/cc048d42-521e-4cb5-aaef-3f090f4c5746" />
 
+
+<img width="1917" height="1197" alt="Screenshot 2026-11-03 173729" src="https://github.com/user-attachments/assets/69868ae1-ac4e-47d5-8e68-0fa5e7e2d3ef" />
 
 
 # Result:
-The crowd funding experiment has been done successfully.
+The certification verification experiment has been done successfully.
 
